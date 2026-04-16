@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>teeo – Gizlilik Politikası</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0d0d21;
+      color: #e0e0f0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 0 20px 80px;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      margin-bottom: 48px;
+    }
+    .logo { display: inline-flex; align-items: baseline; gap: 0; font-size: 42px; font-weight: 900; letter-spacing: -1px; color: #4DD9F2; }
+    .logo .e-mirror { display: inline-block; transform: scaleX(-1); }
+    header p { margin-top: 10px; color: rgba(255,255,255,0.4); font-size: 14px; }
+    .container { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 28px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .updated { font-size: 13px; color: rgba(255,255,255,0.35); margin-bottom: 40px; }
+    h2 { font-size: 18px; font-weight: 700; color: #4DD9F2; margin: 36px 0 12px; }
+    p, li { color: rgba(255,255,255,0.70); margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    a { color: #4DD9F2; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-top: 8px;
+    }
+    footer { text-align: center; margin-top: 64px; font-size: 13px; color: rgba(255,255,255,0.22); }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo"><span>t</span><span>e</span><span class="e-mirror">e</span><span>o</span></div>
+  <p>Sosyal Yatırım Uygulaması</p>
+</header>
+<div class="container">
+  <h1>Gizlilik Politikası</h1>
+  <p class="updated">Son güncelleme: Nisan 2025</p>
+  <p>teeo olarak gizliliğinizi ciddiye alıyoruz. Bu politika, uygulamamızı kullandığınızda hangi bilgilerin toplandığını, nasıl kullanıldığını ve nasıl korunduğunu açıklamaktadır.</p>
+
+  <h2>1. Toplanan Bilgiler</h2>
+  <div class="card">
+    <p><strong>Hesap bilgileri:</strong> Kayıt sırasında e-posta adresiniz, ad-soyadınız ve kullanıcı adınız alınır.</p>
+    <p><strong>Profil bilgileri:</strong> Seçtiğiniz avatar ve görünen ad.</p>
+    <p><strong>Portföy verileri:</strong> Uygulamaya girdiğiniz varlık, miktar ve maliyet bilgileri.</p>
+    <p><strong>Mesajlar ve teeo'lar:</strong> Arkadaşlarınıza gönderdiğiniz mesajlar ve yatırım sinyalleri sunucularımızda şifreli olarak saklanır.</p>
+    <p><strong>Arkadaşlık bağlantıları:</strong> Eklediğiniz arkadaşlar ve grup üyelikleri.</p>
+    <p style="margin-bottom:0"><strong>Teknik veriler:</strong> Uygulama hatalarını düzeltmek amacıyla anonim kullanım verileri toplanabilir.</p>
+  </div>
+
+  <h2>2. Bilgilerin Kullanımı</h2>
+  <p>Topladığımız bilgileri yalnızca aşağıdaki amaçlarla kullanırız:</p>
+  <ul>
+    <li>Hesabınızı oluşturmak ve yönetmek</li>
+    <li>Arkadaşlarınızla mesajlaşma ve teeo paylaşımını sağlamak</li>
+    <li>Portföy takibi özelliklerini sunmak</li>
+    <li>Uygulama performansını ve güvenilirliğini iyileştirmek</li>
+    <li>Yasal yükümlülükleri yerine getirmek</li>
+  </ul>
+  <p>Bilgilerinizi üçüncü taraflara satmıyor, kiralamıyor veya ticari amaçla paylaşmıyoruz.</p>
+
+  <h2>3. Üçüncü Taraf Hizmetler</h2>
+  <div class="card">
+    <p><strong>Supabase:</strong> Kullanıcı kimlik doğrulaması ve veri depolama altyapımız. <a href="https://supabase.com/privacy" target="_blank">Supabase Gizlilik Politikası →</a></p>
+    <p><strong>Yahoo Finance API:</strong> Hisse senedi ve kripto fiyatları için anonim olarak kullanılır. Kişisel veri aktarımı yapılmaz.</p>
+    <p style="margin-bottom:0"><strong>TEFAS:</strong> Türkiye Elektronik Fon Alım Satım Platformu'ndan fon verileri alınır. Kişisel veri aktarımı yapılmaz.</p>
+  </div>
+
+  <h2>4. Veri Güvenliği</h2>
+  <p>Verileriniz endüstri standardı şifreleme yöntemleriyle korunmaktadır. Supabase altyapısı Row Level Security (RLS) ile her kullanıcının yalnızca kendi verilerine erişmesini sağlar. Mesajlarınız yalnızca konuşmada yer alan taraflarca görülebilir.</p>
+
+  <h2>5. Veri Saklama</h2>
+  <p>Hesabınız aktif olduğu sürece verileriniz saklanır. Hesabınızı silmek istediğinizde uygulama içi destek üzerinden bizimle iletişime geçebilirsiniz; verileriniz 30 gün içinde sistemlerimizden silinir.</p>
+
+  <h2>6. Çocukların Gizliliği</h2>
+  <p>teeo, 17 yaş ve üzeri kullanıcılara yöneliktir. 17 yaşından küçük bireylerin uygulamamızı kullanması beklenmemektedir. Böyle bir durumun farkına varırsak söz konusu verileri derhal sileriz.</p>
+
+  <h2>7. Haklarınız</h2>
+  <ul>
+    <li>Verilerinize erişim talep etme</li>
+    <li>Yanlış verilerin düzeltilmesini isteme</li>
+    <li>Verilerinizin silinmesini talep etme</li>
+    <li>Veri işlemeye itiraz etme</li>
+  </ul>
+
+  <h2>8. Politika Değişiklikleri</h2>
+  <p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişiklikler olduğunda uygulama içinde bildirim yapılır.</p>
+
+  <h2>9. İletişim</h2>
+  <p>Gizlilik politikamız hakkında sorularınız için: <a href="mailto:saygin_seval@hotmail.com">saygin_seval@hotmail.com</a></p>
+</div>
+<footer>&copy; 2025 teeo. Tüm hakları saklıdır.</footer>
+</body>
+</html>
